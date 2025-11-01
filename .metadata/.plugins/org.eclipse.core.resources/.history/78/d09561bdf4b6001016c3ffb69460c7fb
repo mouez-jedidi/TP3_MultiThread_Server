@@ -1,0 +1,10 @@
+package TP3_3_1;
+
+public class ClientHandler {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
